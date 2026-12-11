@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [2393-match-substring-after-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2393-match-substring-after-replacement) |
+| [4346-subsequence-after-one-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4346-subsequence-after-one-replacement) |
 ## String Matching
 |  |
 | ------- |
@@ -23,4 +24,8 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [2388-replace-elements-in-an-array](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2388-replace-elements-in-an-array) |
+## Two Pointers
+|  |
+| ------- |
+| [4346-subsequence-after-one-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4346-subsequence-after-one-replacement) |
 <!---LeetCode Topics End-->
