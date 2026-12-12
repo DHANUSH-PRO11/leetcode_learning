@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | ------- |
 | [2388-replace-elements-in-an-array](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2393-match-substring-after-replacement) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -28,4 +29,16 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [4346-subsequence-after-one-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4346-subsequence-after-one-replacement) |
+## Math
+|  |
+| ------- |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+## Greedy
+|  |
+| ------- |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+## Sorting
+|  |
+| ------- |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
