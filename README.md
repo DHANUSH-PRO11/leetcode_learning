@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## String
 |  |
 | ------- |
+| [1954-replace-all-digits-with-characters](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/1954-replace-all-digits-with-characters) |
 | [2393-match-substring-after-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2393-match-substring-after-replacement) |
 | [4346-subsequence-after-one-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4346-subsequence-after-one-replacement) |
 ## String Matching
