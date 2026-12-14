@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## Array
 |  |
 | ------- |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2388-replace-elements-in-an-array](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2393-match-substring-after-replacement) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
@@ -42,4 +43,12 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2193-count-fertile-pyramids-in-a-land) |
+## Matrix
+|  |
+| ------- |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2193-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
