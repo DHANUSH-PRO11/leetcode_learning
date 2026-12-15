@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## Array
 |  |
 | ------- |
+| [2103-find-all-groups-of-farmland](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2103-find-all-groups-of-farmland) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2388-replace-elements-in-an-array](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2393-match-substring-after-replacement) |
@@ -50,5 +51,14 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## Matrix
 |  |
 | ------- |
+| [2103-find-all-groups-of-farmland](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2103-find-all-groups-of-farmland) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2193-count-fertile-pyramids-in-a-land) |
+## Depth-First Search
+|  |
+| ------- |
+| [2103-find-all-groups-of-farmland](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2103-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [2103-find-all-groups-of-farmland](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2103-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
