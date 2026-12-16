@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2388-replace-elements-in-an-array](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2393-match-substring-after-replacement) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2193-count-fertile-pyramids-in-a-land) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Matrix
 |  |
 | ------- |
