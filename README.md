@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2393-match-substring-after-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2393-match-substring-after-replacement) |
 | [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+| [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -63,4 +64,8 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [2103-find-all-groups-of-farmland](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2103-find-all-groups-of-farmland) |
+## Enumeration
+|  |
+| ------- |
+| [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
