@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## Array
 |  |
 | ------- |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2103-find-all-groups-of-farmland](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2103-find-all-groups-of-farmland) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2388-replace-elements-in-an-array](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2388-replace-elements-in-an-array) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [1954-replace-all-digits-with-characters](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/1954-replace-all-digits-with-characters) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2393-match-substring-after-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2393-match-substring-after-replacement) |
 | [4346-subsequence-after-one-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4346-subsequence-after-one-replacement) |
 ## String Matching
@@ -34,6 +36,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## Two Pointers
 |  |
 | ------- |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [4346-subsequence-after-one-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4346-subsequence-after-one-replacement) |
 ## Math
 |  |
