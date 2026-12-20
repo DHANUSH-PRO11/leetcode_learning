@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2103-find-all-groups-of-farmland](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2103-find-all-groups-of-farmland) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2193-count-fertile-pyramids-in-a-land) |
+| [2227-sum-of-subarray-ranges](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2227-sum-of-subarray-ranges) |
 | [2388-replace-elements-in-an-array](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2393-match-substring-after-replacement) |
 | [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
@@ -81,4 +82,12 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
+## Stack
+|  |
+| ------- |
+| [2227-sum-of-subarray-ranges](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2227-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2227-sum-of-subarray-ranges](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2227-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
