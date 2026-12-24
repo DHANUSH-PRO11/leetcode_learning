@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/0319-bulb-switcher) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -103,4 +104,8 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
