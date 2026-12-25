@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/0672-bulb-switcher-ii) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -75,10 +76,12 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/0672-bulb-switcher-ii) |
 | [2103-find-all-groups-of-farmland](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2103-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/0672-bulb-switcher-ii) |
 | [2103-find-all-groups-of-farmland](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/2103-find-all-groups-of-farmland) |
 ## Enumeration
 |  |
@@ -108,4 +111,8 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/DHANUSH-PRO11/leetcode_learning/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
